@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AboutS23UHook</string>
+    <string name="xposed_description">修改 OriginOS 4 关于手机与版本信息型号代码为 Galaxy S23 Ultra 美版无锁 (SM-S918U1)，恢复内存并排并隐藏自研芯片栏</string>
+</resources>
